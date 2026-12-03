@@ -18,8 +18,7 @@ Windows 11, Google Chrome 120+
 - BUG-01: не раскрывается фильтр «Цена» при пустой выдаче
 - BUG-02: окно поиска не закрывается кликом по фону
 
-## Файлы
-- [Тест-документация (xlsx)](QA_Test_Documentation_SuperStep_kz.xlsx)
+## Ссылка на документацию
 - [Google Sheets](https://docs.google.com/spreadsheets/d/1fBVPUp-MfGct6G6gsVzzQlmHS9hkzeFNF2zepDyZY3I/edit?usp=sharing)
 
 
